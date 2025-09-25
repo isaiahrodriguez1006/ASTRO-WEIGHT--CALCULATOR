@@ -1,15 +1,38 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <title>Astro Weight Calculator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <!-- Write your markup here  -->
+  <div class="container">
+    <!-- 🔥 New spinning planet -->
+    <div class="planet"></div>
 
+    <h1 class="title">🌌 Astro Weight Calculator</h1>
+    <p class="subtitle">Discover your weight on other planets!</p>
+
+    <div class="form">
+      <input id="user-weight" type="number" placeholder="Enter your weight (lbs)" />
+      <select id="planets"></select>
+      <button id="calculate-button">🚀 Calculate</button>
+    </div>
+
+    <p id="output" class="result">Your result will appear here ✨</p>
+  </div>
+
+  <!-- Script -->
   <script src="main.js" charset="utf-8"></script>
 </body>
-
 </html>
+
